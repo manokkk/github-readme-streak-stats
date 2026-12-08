@@ -5,11 +5,11 @@ declare(strict_types=1);
 /**
  * Simple file-based cache for GitHub contribution stats
  *
- * Caches stats for 24 hours to avoid repeated API calls
+ * Caches stats for 15 minutes to keep README stats fresh while avoiding repeated API calls
  */
 
-// Default cache duration: 24 hours (in seconds)
-define("CACHE_DURATION", 24 * 60 * 60);
+// Default cache duration: 15 minutes (in seconds)
+define("CACHE_DURATION", 15 * 60);
 define("CACHE_DIR", __DIR__ . "/../cache");
 
 /**
